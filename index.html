@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Github Dev Finder</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Github Dev Finder</h1> <br>
+        <input type="text" id="username" placeholder="Enter Github Username"><br><br>
+        <button class="find-btn" onclick="fetchUser()">Find Developer</button>
+       
+        <div id="profile" class="profile">
+            <img id="avatar" src="" alt="userAvatar">
+            <div class="info"><strong>Name:</strong> <span id="name"></span></div>
+            <div class="info"><strong>Bio:</strong> <span id="bio"></span></div>
+            <div class="info"><strong>Public Repos:</strong> <span id="repos"></span></div>
+            <div class="info"><strong>Followers:</strong> <span id="followers"></span></div>
+            <div class="info"><strong>Following:</strong> <span id="following"></span></div>
+            <button class="prof-link-btn"><a href="#" target="_blank" id="profile-link">Visit Profile</a></button>
+        </div>
+        <div id="error" class="error"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
